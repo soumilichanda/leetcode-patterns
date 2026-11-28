@@ -2,8 +2,8 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-117%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-55%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-119%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-56%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
@@ -119,6 +119,8 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 | 813 | [Largest Sum of Averages](https://leetcode.com/problems/largest-sum-of-averages/) | Medium | DP Optimization | Space-compressed k-partition prefix-average DP | `O(k * n^2)` | `O(n)` | [Code](54_dp_optimization/0813_largest_sum_of_averages.py) |
 | 982 | [982. Triples with Bitwise AND Equal To Zero](https://leetcode.com/problems/triples-with-bitwise-and-equal-to-zero/) | Hard | SOS Bitmask DP | Pairwise AND frequency + Sum Over Subsets (SOS) complement lookup | `O(n^2 + B*2^B)` | `O(2^B)` | [Python](55_sos_bitmask_dp/0982_triples_with_bitwise_and_equal_to_zero.py) |
 | 1178 | [1178. Number of Valid Words for Each Puzzle](https://leetcode.com/problems/number-of-valid-words-for-each-puzzle/) | Hard | SOS Bitmask DP | 26-bit mask compression + 2^6 submask enumeration with mandatory first-bit | `O(W*L + P*2^6)` | `O(W)` | [Python](55_sos_bitmask_dp/1178_number_of_valid_words_for_each_puzzle.py) |
+| 790 | [790. Domino and Tromino Tiling](https://leetcode.com/problems/domino-and-tromino-tiling/) | Medium | Broken Profile DP | 3-state column boundary profile recurrence (`full`, `top_missing`, `bottom_missing`) | `O(n)` | `O(1)` | [Python](56_broken_profile_tiling_dp/0790_domino_and_tromino_tiling.py) |
+| 1659 | [1659. Maximize Grid Happiness](https://leetcode.com/problems/maximize-grid-happiness/) | Hard | Broken Profile DP | Base-3 sliding row-profile bitmask DP over cell placement states | `O(m*n*I*E*3^n)` | `O(m*n*I*E*3^n)` | [Python](56_broken_profile_tiling_dp/1659_maximize_grid_happiness.py) |
 
 
 ## 🧪 Automated Testing & Verification
@@ -132,3 +134,4 @@ pytest -v 12_dynamic_programming_2d/test_dp_2d.py
 pytest -v 20_tries/test_tries.py
 pytest -v 21_heaps/test_heaps.py
 pytest -v 24_mst_union_find/test_mst_union_find.py
+
