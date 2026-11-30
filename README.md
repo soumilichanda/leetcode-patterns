@@ -2,8 +2,8 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-121%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-57%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-123%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-58%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
@@ -123,6 +123,8 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 | 1659 | [1659. Maximize Grid Happiness](https://leetcode.com/problems/maximize-grid-happiness/) | Hard | Broken Profile DP | Base-3 sliding row-profile bitmask DP over cell placement states | `O(m*n*I*E*3^n)` | `O(m*n*I*E*3^n)` | [Python](56_broken_profile_tiling_dp/1659_maximize_grid_happiness.py) |
 | 1000 | [1000. Minimum Cost to Merge Stones](https://leetcode.com/problems/minimum-cost-to-merge-stones/) | Hard | Interval DP | Prefix-sum K-pile interval merge DP with `(k-1)` step splitting | `O(n^3/k)` | `O(n^2)` | [Python](57_interval_minimax_dp/1000_minimum_cost_to_merge_stones.py) |
 | 375 | [375. Guess Number Higher or Lower II](https://leetcode.com/problems/guess-number-higher-or-lower-ii/) | Medium | Interval DP | Adversarial minimax worst-case range DP with upper-half pivot pruning | `O(n^3)` | `O(n^2)` | [Python](57_interval_minimax_dp/0375_guess_number_higher_or_lower_ii.py) |
+| 1130 | [1130. Minimum Cost Tree From Leaf Values](https://leetcode.com/problems/minimum-cost-tree-from-leaf-values/) | Medium | Interval DP | Monotonic decreasing stack & max-leaf interval product DP | `O(n)` | `O(n)` | [Python](58_optimal_bst_interval_dp/1130_minimum_cost_tree_from_leaf_values.py) |
+| 1039 | [1039. Minimum Score Triangulation of Polygon](https://leetcode.com/problems/minimum-score-triangulation-of-polygon/) | Medium | Interval DP | Cyclic vertex-triangle chord partition DP | `O(n^3)` | `O(n^2)` | [Python](58_optimal_bst_interval_dp/1039_minimum_score_triangulation_of_polygon.py) |
 
 
 ## 🧪 Automated Testing & Verification
