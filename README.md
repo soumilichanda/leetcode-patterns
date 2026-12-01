@@ -2,8 +2,8 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-123%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-58%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-125%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-59%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
@@ -125,6 +125,8 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 | 375 | [375. Guess Number Higher or Lower II](https://leetcode.com/problems/guess-number-higher-or-lower-ii/) | Medium | Interval DP | Adversarial minimax worst-case range DP with upper-half pivot pruning | `O(n^3)` | `O(n^2)` | [Python](57_interval_minimax_dp/0375_guess_number_higher_or_lower_ii.py) |
 | 1130 | [1130. Minimum Cost Tree From Leaf Values](https://leetcode.com/problems/minimum-cost-tree-from-leaf-values/) | Medium | Interval DP | Monotonic decreasing stack & max-leaf interval product DP | `O(n)` | `O(n)` | [Python](58_optimal_bst_interval_dp/1130_minimum_cost_tree_from_leaf_values.py) |
 | 1039 | [1039. Minimum Score Triangulation of Polygon](https://leetcode.com/problems/minimum-score-triangulation-of-polygon/) | Medium | Interval DP | Cyclic vertex-triangle chord partition DP | `O(n^3)` | `O(n^2)` | [Python](58_optimal_bst_interval_dp/1039_minimum_score_triangulation_of_polygon.py) |
+| 664 | [664. Strange Printer](https://leetcode.com/problems/strange-printer/) | Hard | Interval DP | Boundary-match interval DP with consecutive run compression | `O(n^3)` | `O(n^2)` | [Python](59_carry_count_interval_dp/0664_strange_printer.py) |
+| 546 | [546. Remove Boxes](https://leetcode.com/problems/remove-boxes/) | Hard | Interval DP | 3D carry-count interval DP with run-length memoization | `O(n^4)` | `O(n^3)` | [Python](59_carry_count_interval_dp/0546_remove_boxes.py) |
 
 
 ## 🧪 Automated Testing & Verification
