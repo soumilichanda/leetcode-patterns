@@ -2,11 +2,14 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-129%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-61%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-131%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-62%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
+
+| 1235 | [1235. Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling/) | Hard | Weighted Interval DP | End-time sorted DP with binary search transition | `O(n log n)` | `O(n)` | [Python](62_weighted_interval_slope_dp/1235_maximum_profit_in_job_scheduling.py) |
+| 1335 | [1335. Minimum Difficulty of a Job Schedule](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/) | Hard | Monotonic Stack DP | Linear day partition via monotonic decreasing stack | `O(d * n)` | `O(n)` | [Python](62_weighted_interval_slope_dp/1335_minimum_difficulty_of_a_job_schedule.py) |
 
 ## 📊 Pattern Progress Tracker
 
