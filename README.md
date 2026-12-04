@@ -8,8 +8,7 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 
 ---
 
-| 1235 | [1235. Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling/) | Hard | Weighted Interval DP | End-time sorted DP with binary search transition | `O(n log n)` | `O(n)` | [Python](62_weighted_interval_slope_dp/1235_maximum_profit_in_job_scheduling.py) |
-| 1335 | [1335. Minimum Difficulty of a Job Schedule](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/) | Hard | Monotonic Stack DP | Linear day partition via monotonic decreasing stack | `O(d * n)` | `O(n)` | [Python](62_weighted_interval_slope_dp/1335_minimum_difficulty_of_a_job_schedule.py) |
+
 
 ## 📊 Pattern Progress Tracker
 
@@ -134,6 +133,8 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 | 1547 | [1547. Minimum Cost to Cut a Stick](https://leetcode.com/problems/minimum-cost-to-cut-a-stick/) | Hard | Knuth-Yao Interval DP | Quadrangle-inequality monotonic split-point interval optimization | `O(k^2)` | `O(k^2)` | [Python](60_optimal_bst_knuth_yao_dp/1547_minimum_cost_to_cut_a_stick.py) |
 | 1478 | [1478. Allocate Mailboxes](https://leetcode.com/problems/allocate-mailboxes/) | Hard | Divide & Conquer DP | Median mailbox cost with monotonic decision-point D&C DP | `O(k * n log n)` | `O(n)` | [Python](61_divide_and_conquer_dp/1478_allocate_mailboxes.py) |
 | 813 | [813. Largest Sum of Averages](https://leetcode.com/problems/largest-sum-of-averages/) | Medium | Divide & Conquer DP | Max-average contiguous partition via monotonic D&C DP | `O(k * n log n)` | `O(n)` | [Python](61_divide_and_conquer_dp/0813_largest_sum_of_averages.py) |
+| 1235 | [1235. Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling/) | Hard | Weighted Interval DP | End-time sorted DP with binary search transition | `O(n log n)` | `O(n)` | [Python](62_weighted_interval_slope_dp/1235_maximum_profit_in_job_scheduling.py) |
+| 1335 | [1335. Minimum Difficulty of a Job Schedule](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/) | Hard | Monotonic Stack DP | Linear day partition via monotonic decreasing stack | `O(d * n)` | `O(n)` | [Python](62_weighted_interval_slope_dp/1335_minimum_difficulty_of_a_job_schedule.py) |
 
 
 ## 🧪 Automated Testing & Verification
