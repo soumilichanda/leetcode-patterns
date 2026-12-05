@@ -2,11 +2,13 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-131%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-62%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-133%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-63%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
+
+
 
 
 
@@ -135,6 +137,8 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 | 813 | [813. Largest Sum of Averages](https://leetcode.com/problems/largest-sum-of-averages/) | Medium | Divide & Conquer DP | Max-average contiguous partition via monotonic D&C DP | `O(k * n log n)` | `O(n)` | [Python](61_divide_and_conquer_dp/0813_largest_sum_of_averages.py) |
 | 1235 | [1235. Maximum Profit in Job Scheduling](https://leetcode.com/problems/maximum-profit-in-job-scheduling/) | Hard | Weighted Interval DP | End-time sorted DP with binary search transition | `O(n log n)` | `O(n)` | [Python](62_weighted_interval_slope_dp/1235_maximum_profit_in_job_scheduling.py) |
 | 1335 | [1335. Minimum Difficulty of a Job Schedule](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/) | Hard | Monotonic Stack DP | Linear day partition via monotonic decreasing stack | `O(d * n)` | `O(n)` | [Python](62_weighted_interval_slope_dp/1335_minimum_difficulty_of_a_job_schedule.py) |
+| 1499 | [1499. Max Value of Equation](https://leetcode.com/problems/max-value-of-equation/) | Hard | Monotonic Deque / CHT | Slope-intercept monotonic decreasing deque within x-window `k` | `O(n)` | `O(n)` | [Python](63_convex_hull_monotonic_dp/1499_max_value_of_equation.py) |
+| 1687 | [1687. Delivering Boxes from Storage to Ports](https://leetcode.com/problems/delivering-boxes-from-storage-to-ports/) | Hard | Monotonic Deque DP | Sliding-window monotonic DP over box count and weight limits | `O(n)` | `O(n)` | [Python](63_convex_hull_monotonic_dp/1687_delivering_boxes_from_storage_to_ports.py) |
 
 
 ## 🧪 Automated Testing & Verification
