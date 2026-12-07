@@ -2,7 +2,7 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-133%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-135%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
 [![Clusters Completed](https://img.shields.io/badge/Clusters-63%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
@@ -139,7 +139,10 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 | 1335 | [1335. Minimum Difficulty of a Job Schedule](https://leetcode.com/problems/minimum-difficulty-of-a-job-schedule/) | Hard | Monotonic Stack DP | Linear day partition via monotonic decreasing stack | `O(d * n)` | `O(n)` | [Python](62_weighted_interval_slope_dp/1335_minimum_difficulty_of_a_job_schedule.py) |
 | 1499 | [1499. Max Value of Equation](https://leetcode.com/problems/max-value-of-equation/) | Hard | Monotonic Deque / CHT | Slope-intercept monotonic decreasing deque within x-window `k` | `O(n)` | `O(n)` | [Python](63_convex_hull_monotonic_dp/1499_max_value_of_equation.py) |
 | 1687 | [1687. Delivering Boxes from Storage to Ports](https://leetcode.com/problems/delivering-boxes-from-storage-to-ports/) | Hard | Monotonic Deque DP | Sliding-window monotonic DP over box count and weight limits | `O(n)` | `O(n)` | [Python](63_convex_hull_monotonic_dp/1687_delivering_boxes_from_storage_to_ports.py) |
+| LiChao | [Dynamic Hull Line Queries (Li Chao Tree)](https://cp-algorithms.com/geometry/convex_hull_trick.html) | Hard | Li Chao DP | Dynamic segment tree over non-monotonic line space | \O(log C)\ | \O(n log C)\ | [Code](64_li_chao_segment_tree_dp/li_chao_tree_line_queries.py) |
+| 2945 | [Find Maximum Non-decreasing Array Length](https://leetcode.com/problems/find-maximum-non-decreasing-array-length/) | Hard | Li Chao DP | Dynamic hull lower-envelope transition optimization | \O(n log C)\ | \O(n log C)\ | [Code](64_li_chao_segment_tree_dp/2945_find_maximum_non_decreasing_array_length_li_chao.py) |
 
+---
 
 ## 🧪 Automated Testing & Verification
 
