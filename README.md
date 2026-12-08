@@ -3,7 +3,7 @@
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
 [![Solved Patterns](https://img.shields.io/badge/Solved-137%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-63%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-65%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
@@ -141,6 +141,8 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 | 1687 | [1687. Delivering Boxes from Storage to Ports](https://leetcode.com/problems/delivering-boxes-from-storage-to-ports/) | Hard | Monotonic Deque DP | Sliding-window monotonic DP over box count and weight limits | `O(n)` | `O(n)` | [Python](63_convex_hull_monotonic_dp/1687_delivering_boxes_from_storage_to_ports.py) |
 | LiChao | [Dynamic Hull Line Queries (Li Chao Tree)](https://cp-algorithms.com/geometry/convex_hull_trick.html) | Hard | Li Chao DP | Dynamic segment tree over non-monotonic line space | \O(log C)\ | \O(n log C)\ | [Code](64_li_chao_segment_tree_dp/li_chao_tree_line_queries.py) |
 | 2945 | [Find Maximum Non-decreasing Array Length](https://leetcode.com/problems/find-maximum-non-decreasing-array-length/) | Hard | Li Chao DP | Dynamic hull lower-envelope transition optimization | \O(n log C)\ | \O(n log C)\ | [Code](64_li_chao_segment_tree_dp/2945_find_maximum_non_decreasing_array_length_li_chao.py) |
+| 1000 | [1000. Minimum Cost to Merge Stones](https://leetcode.com/problems/minimum-cost-to-merge-stones/) | Hard | Knuth / Interval DP | Generalized k-pile interval merge with prefix-sum quadrangle cost | `O(n^3 / k)` | `O(n^2)` | [Python](65_knuth_optimization_interval_dp/1000_minimum_cost_to_merge_stones.py) |
+| 312 | [312. Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | Knuth / Interval DP | Reverse-boundary interval DP over last-burst optimal split point | `O(n^3)` | `O(n^2)` | [Python](65_knuth_optimization_interval_dp/0312_burst_balloons.py) |
 
 ---
 
