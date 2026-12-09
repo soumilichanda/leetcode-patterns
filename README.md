@@ -2,8 +2,8 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-137%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-65%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-139%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-66%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
@@ -11,6 +11,9 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 
 
 
+
+| 2263 | [2263. Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/) | Hard | Slope Trick DP | Max-heap convex piecewise-linear slope breakpoint tracking | `O(n log n)` | `O(n)` | [Python](66_slope_trick_convex_dp/2263_make_array_non_decreasing_or_non_increasing.py) |
+| 3077 | [3077. Maximum Strength of K Disjoint Subarrays](https://leetcode.com/problems/maximum-strength-of-k-disjoint-subarrays/) | Hard | Slope / Envelope DP | K-partition weighted subarray DP with rolling running envelope | `O(k * n)` | `O(n)` | [Python](66_slope_trick_convex_dp/3077_maximum_strength_of_k_disjoint_subarrays.py) |
 
 ## 📊 Pattern Progress Tracker
 
