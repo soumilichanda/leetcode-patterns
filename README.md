@@ -12,8 +12,7 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 
 
 
-| 2263 | [2263. Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/) | Hard | Slope Trick DP | Max-heap convex piecewise-linear slope breakpoint tracking | `O(n log n)` | `O(n)` | [Python](66_slope_trick_convex_dp/2263_make_array_non_decreasing_or_non_increasing.py) |
-| 3077 | [3077. Maximum Strength of K Disjoint Subarrays](https://leetcode.com/problems/maximum-strength-of-k-disjoint-subarrays/) | Hard | Slope / Envelope DP | K-partition weighted subarray DP with rolling running envelope | `O(k * n)` | `O(n)` | [Python](66_slope_trick_convex_dp/3077_maximum_strength_of_k_disjoint_subarrays.py) |
+
 
 ## 📊 Pattern Progress Tracker
 
@@ -146,6 +145,8 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 | 2945 | [Find Maximum Non-decreasing Array Length](https://leetcode.com/problems/find-maximum-non-decreasing-array-length/) | Hard | Li Chao DP | Dynamic hull lower-envelope transition optimization | \O(n log C)\ | \O(n log C)\ | [Code](64_li_chao_segment_tree_dp/2945_find_maximum_non_decreasing_array_length_li_chao.py) |
 | 1000 | [1000. Minimum Cost to Merge Stones](https://leetcode.com/problems/minimum-cost-to-merge-stones/) | Hard | Knuth / Interval DP | Generalized k-pile interval merge with prefix-sum quadrangle cost | `O(n^3 / k)` | `O(n^2)` | [Python](65_knuth_optimization_interval_dp/1000_minimum_cost_to_merge_stones.py) |
 | 312 | [312. Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | Knuth / Interval DP | Reverse-boundary interval DP over last-burst optimal split point | `O(n^3)` | `O(n^2)` | [Python](65_knuth_optimization_interval_dp/0312_burst_balloons.py) |
+| 2263 | [2263. Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/) | Hard | Slope Trick DP | Max-heap convex piecewise-linear slope breakpoint tracking | `O(n log n)` | `O(n)` | [Python](66_slope_trick_convex_dp/2263_make_array_non_decreasing_or_non_increasing.py) |
+| 3077 | [3077. Maximum Strength of K Disjoint Subarrays](https://leetcode.com/problems/maximum-strength-of-k-disjoint-subarrays/) | Hard | Slope / Envelope DP | K-partition weighted subarray DP with rolling running envelope | `O(k * n)` | `O(n)` | [Python](66_slope_trick_convex_dp/3077_maximum_strength_of_k_disjoint_subarrays.py) |
 
 ---
 
