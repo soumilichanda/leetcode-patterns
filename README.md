@@ -2,7 +2,7 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-139%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-141%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
 [![Clusters Completed](https://img.shields.io/badge/Clusters-66%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
@@ -147,6 +147,8 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 | 312 | [312. Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | Knuth / Interval DP | Reverse-boundary interval DP over last-burst optimal split point | `O(n^3)` | `O(n^2)` | [Python](65_knuth_optimization_interval_dp/0312_burst_balloons.py) |
 | 2263 | [2263. Make Array Non-decreasing or Non-increasing](https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing/) | Hard | Slope Trick DP | Max-heap convex piecewise-linear slope breakpoint tracking | `O(n log n)` | `O(n)` | [Python](66_slope_trick_convex_dp/2263_make_array_non_decreasing_or_non_increasing.py) |
 | 3077 | [3077. Maximum Strength of K Disjoint Subarrays](https://leetcode.com/problems/maximum-strength-of-k-disjoint-subarrays/) | Hard | Slope / Envelope DP | K-partition weighted subarray DP with rolling running envelope | `O(k * n)` | `O(n)` | [Python](66_slope_trick_convex_dp/3077_maximum_strength_of_k_disjoint_subarrays.py) |
+| 907 | [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/) | Medium | Monotonic Stack DP | Cartesian tree left/right strictly-less contribution boundaries | O(n) | O(n) | [Code](67_monotonic_stack_cartesian_dp/0907_sum_of_subarray_minimums.py) |
+| 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | Monotonic Stack DP | Dual min/max monotonic stack range contribution decomposition | O(n) | O(n) | [Code](67_monotonic_stack_cartesian_dp/2104_sum_of_subarray_ranges.py) |
 
 ---
 
