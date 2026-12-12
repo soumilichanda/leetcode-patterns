@@ -2,8 +2,8 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-143%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-66%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-145%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-69%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
@@ -149,6 +149,8 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 | 3077 | [3077. Maximum Strength of K Disjoint Subarrays](https://leetcode.com/problems/maximum-strength-of-k-disjoint-subarrays/) | Hard | Slope / Envelope DP | K-partition weighted subarray DP with rolling running envelope | `O(k * n)` | `O(n)` | [Python](66_slope_trick_convex_dp/3077_maximum_strength_of_k_disjoint_subarrays.py) |
 | 907 | [Sum of Subarray Minimums](https://leetcode.com/problems/sum-of-subarray-minimums/) | Medium | Monotonic Stack DP | Cartesian tree left/right strictly-less contribution boundaries | O(n) | O(n) | [Code](67_monotonic_stack_cartesian_dp/0907_sum_of_subarray_minimums.py) |
 | 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | Monotonic Stack DP | Dual min/max monotonic stack range contribution decomposition | O(n) | O(n) | [Code](67_monotonic_stack_cartesian_dp/2104_sum_of_subarray_ranges.py) |
+| 1349 | [1349. Maximum Students Taking Exam](https://leetcode.com/problems/maximum-students-taking-exam/) | Hard | Bitmask Profile DP | Row-by-row valid seat submask transitions with horizontal & diagonal non-adjacency checks | `O(m * 4^n)` | `O(2^n)` | [Python](69_bitmask_profile_optimization_dp/1349_maximum_students_taking_exam.py) |
+| 1434 | [1434. Number of Ways to Wear Different Hats to Each Other](https://leetcode.com/problems/number-of-ways-to-wear-different-hats-to-each-other/) | Hard | Bitmask Profile DP | Domain-inverted object-to-person bitmask DP sweeping across hats (`40 x 2^10`) | `O(H * 2^N)` | `O(2^N)` | [Python](69_bitmask_profile_optimization_dp/1434_number_of_ways_to_wear_different_hats.py) |
 
 ---
 
@@ -163,7 +165,4 @@ pytest -v 12_dynamic_programming_2d/test_dp_2d.py
 pytest -v 20_tries/test_tries.py
 pytest -v 21_heaps/test_heaps.py
 pytest -v 24_mst_union_find/test_mst_union_find.py
-
-
-
 
