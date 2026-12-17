@@ -2,8 +2,8 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-149%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-71%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-151%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-72%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
@@ -13,6 +13,9 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 
 
 
+
+| 2581 | [2581. Count Number of Possible Root Nodes](https://leetcode.com/problems/count-number-of-possible-root-nodes/) | Hard | Tree Rerooting DP | Two-pass rerooting DFS with hash-set directed guess flip | `O(n + |guesses|)` | `O(n + |guesses|)` | [Python](72_tree_rerooting_root_count/2581_count_number_of_possible_root_nodes.py) |
+| 2858 | [2858. Minimum Edge Reversals So Every Node Is Reachable](https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable/) | Hard | Tree Rerooting DP | Bidirectional weighted rerooting DP for edge reversal cost | `O(n)` | `O(n)` | [Python](72_tree_rerooting_root_count/2858_minimum_edge_reversals.py) |
 
 ## 📊 Pattern Progress Tracker
 
