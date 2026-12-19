@@ -2,8 +2,8 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-151%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-72%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-153%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-73%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
@@ -174,4 +174,7 @@ pytest -v 24_mst_union_find/test_mst_union_find.py
 
 
 | **Cluster 71: DP — Tree Rerooting & Subtree Distance Accumulation** | LC 834 (Sum of Distances in Tree), LC 310 (Minimum Height Trees) | Two-pass down-up subtree rerooting DP & topological leaf-peeling centroid decomposition | $\mathcal{O}(n)$ |
+
+
+| **Cluster 73: Tree DP — Greedy State Coverage & Non-Adjacent Subtrees** | LC 968 (Binary Tree Cameras), LC 337 (House Robber III) | 3-state post-order greedy camera placement & (rob, skip) subtree pair DP | O(n) |
 
