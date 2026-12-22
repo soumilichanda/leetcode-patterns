@@ -2,8 +2,8 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-153%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-73%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-155%20Patterns-brightgreen.svg)](#-solved-problems-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-74%20Clusters-brightgreen.svg)](#-solved-problems-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
@@ -14,8 +14,7 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 
 
 
-| 2581 | [2581. Count Number of Possible Root Nodes](https://leetcode.com/problems/count-number-of-possible-root-nodes/) | Hard | Tree Rerooting DP | Two-pass rerooting DFS with hash-set directed guess flip | `O(n + |guesses|)` | `O(n + |guesses|)` | [Python](72_tree_rerooting_root_count/2581_count_number_of_possible_root_nodes.py) |
-| 2858 | [2858. Minimum Edge Reversals So Every Node Is Reachable](https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable/) | Hard | Tree Rerooting DP | Bidirectional weighted rerooting DP for edge reversal cost | `O(n)` | `O(n)` | [Python](72_tree_rerooting_root_count/2858_minimum_edge_reversals.py) |
+
 
 ## 📊 Pattern Progress Tracker
 
@@ -154,6 +153,8 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 | 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | Monotonic Stack DP | Dual min/max monotonic stack range contribution decomposition | O(n) | O(n) | [Code](67_monotonic_stack_cartesian_dp/2104_sum_of_subarray_ranges.py) |
 | 1349 | [1349. Maximum Students Taking Exam](https://leetcode.com/problems/maximum-students-taking-exam/) | Hard | Bitmask Profile DP | Row-by-row valid seat submask transitions with horizontal & diagonal non-adjacency checks | `O(m * 4^n)` | `O(2^n)` | [Python](69_bitmask_profile_optimization_dp/1349_maximum_students_taking_exam.py) |
 | 1434 | [1434. Number of Ways to Wear Different Hats to Each Other](https://leetcode.com/problems/number-of-ways-to-wear-different-hats-to-each-other/) | Hard | Bitmask Profile DP | Domain-inverted object-to-person bitmask DP sweeping across hats (`40 x 2^10`) | `O(H * 2^N)` | `O(2^N)` | [Python](69_bitmask_profile_optimization_dp/1434_number_of_ways_to_wear_different_hats.py) |
+| 2581 | [2581. Count Number of Possible Root Nodes](https://leetcode.com/problems/count-number-of-possible-root-nodes/) | Hard | Tree Rerooting DP | Two-pass rerooting DFS with hash-set directed guess flip | `O(n + |guesses|)` | `O(n + |guesses|)` | [Python](72_tree_rerooting_root_count/2581_count_number_of_possible_root_nodes.py) |
+| 2858 | [2858. Minimum Edge Reversals So Every Node Is Reachable](https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable/) | Hard | Tree Rerooting DP | Bidirectional weighted rerooting DP for edge reversal cost | `O(n)` | `O(n)` | [Python](72_tree_rerooting_root_count/2858_minimum_edge_reversals.py) |
 
 ---
 
