@@ -2,8 +2,8 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-161%20Patterns-brightgreen.svg)](#-pattern-progress-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-77%2F77%20Completed-brightgreen.svg)](#-pattern-progress-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-163%20Patterns-brightgreen.svg)](#-pattern-progress-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-78%2F78%20Completed-brightgreen.svg)](#-pattern-progress-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
@@ -18,6 +18,9 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 
 | 987 | [987. Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/) | Hard | Tree Views | Coordinate-tagged DFS sorted by `(row, val)` per column | `O(n log n)` | `O(n)` | [Python](76_tree_views_projection/0987_vertical_order_traversal_of_a_binary_tree.py) |
 | 199 | [199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | Tree Views | Level-order BFS snapshot capturing rightmost node per depth | `O(n)` | `O(w)` | [Python](76_tree_views_projection/0199_binary_tree_right_side_view.py) |
+
+| 297 | [297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | Tree Codec | Preorder DFS with explicit null sentinels | `O(n)` | `O(n)` | [Python](78_tree_codec_path_sum/0297_serialize_and_deserialize_binary_tree.py) |
+| 124 | [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Tree Path DP | Post-order branch-gain clamping with global split-path update | `O(n)` | `O(h)` | [Python](78_tree_codec_path_sum/0124_binary_tree_maximum_path_sum.py) |
 
 ## 📊 Pattern Progress Tracker
 
