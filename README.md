@@ -2,8 +2,8 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-163%20Patterns-brightgreen.svg)](#-pattern-progress-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-78%2F78%20Completed-brightgreen.svg)](#-pattern-progress-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-165%20Patterns-brightgreen.svg)](#-pattern-progress-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-79%2F79%20Completed-brightgreen.svg)](#-pattern-progress-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
@@ -21,6 +21,9 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 
 | 297 | [297. Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | Hard | Tree Codec | Preorder DFS with explicit null sentinels | `O(n)` | `O(n)` | [Python](78_tree_codec_path_sum/0297_serialize_and_deserialize_binary_tree.py) |
 | 124 | [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | Hard | Tree Path DP | Post-order branch-gain clamping with global split-path update | `O(n)` | `O(h)` | [Python](78_tree_codec_path_sum/0124_binary_tree_maximum_path_sum.py) |
+
+| 105 | [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | Tree Construction | Preorder root cursor with hash-map inorder partitioning | `O(n)` | `O(n)` | [Python](79_tree_construction_traversals/0105_construct_binary_tree_from_preorder_and_inorder_traversal.py) |
+| 106 | [106. Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | Tree Construction | Reverse postorder root cursor (right-first) with hash-map inorder partitioning | `O(n)` | `O(n)` | [Python](79_tree_construction_traversals/0106_construct_binary_tree_from_inorder_and_postorder_traversal.py) |
 
 ## 📊 Pattern Progress Tracker
 
