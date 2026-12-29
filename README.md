@@ -2,8 +2,8 @@
 
 Curated solutions to LeetCode problems organized by algorithmic patterns, focusing on strict time/space complexity invariants.
 
-[![Solved Patterns](https://img.shields.io/badge/Solved-165%20Patterns-brightgreen.svg)](#-pattern-progress-tracker)
-[![Clusters Completed](https://img.shields.io/badge/Clusters-79%2F79%20Completed-brightgreen.svg)](#-pattern-progress-tracker)
+[![Solved Patterns](https://img.shields.io/badge/Solved-167%20Patterns-brightgreen.svg)](#-pattern-progress-tracker)
+[![Clusters Completed](https://img.shields.io/badge/Clusters-80%2F80%20Completed-brightgreen.svg)](#-pattern-progress-tracker)
 [![Auxiliary Space Complexity](https://img.shields.io/badge/Complexity-O(1)%20Auxiliary%20Space-dodgerblue.svg)](#-pattern-progress-tracker)
 
 ---
@@ -24,6 +24,9 @@ Curated solutions to LeetCode problems organized by algorithmic patterns, focusi
 
 | 105 | [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | Tree Construction | Preorder root cursor with hash-map inorder partitioning | `O(n)` | `O(n)` | [Python](79_tree_construction_traversals/0105_construct_binary_tree_from_preorder_and_inorder_traversal.py) |
 | 106 | [106. Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | Tree Construction | Reverse postorder root cursor (right-first) with hash-map inorder partitioning | `O(n)` | `O(n)` | [Python](79_tree_construction_traversals/0106_construct_binary_tree_from_inorder_and_postorder_traversal.py) |
+
+| 116 | [116. Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) | Medium | Tree Level Pointers | Constant-space level stitching via linked next pointers | `O(n)` | `O(1)` | [Python](80_tree_width_next_pointers/0116_populating_next_right_pointers_in_each_node.py) |
+| 662 | [662. Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/) | Medium | Tree Width BFS | Normalized per-level heap indexing to prevent overflow | `O(n)` | `O(w)` | [Python](80_tree_width_next_pointers/0662_maximum_width_of_binary_tree.py) |
 
 ## 📊 Pattern Progress Tracker
 
